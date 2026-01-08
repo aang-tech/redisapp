@@ -1,0 +1,5 @@
+----- build the docker image
+docker build .
+
+----- run the container
+docker run <docker id>
